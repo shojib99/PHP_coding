@@ -1,0 +1,18 @@
+<?php
+
+$str = "MadaM";
+
+$reverse = strrev($str);
+
+if ($str == $reverse) {
+
+    echo $str . " is a Palindrome";
+
+}
+else {
+
+    echo $str . " is not a Palindrome";
+
+}
+
+?>
